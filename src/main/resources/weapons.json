@@ -1,0 +1,5 @@
+[
+  { "id": "longsword", "name": "Длинный меч",    "abilities": ["sword-strike", "sword-lunge"] },
+  { "id": "daggers",   "name": "Парные кинжалы", "abilities": ["dagger-stab", "dagger-flurry"] },
+  { "id": "staff",     "name": "Боевой посох",   "abilities": ["staff-strike", "staff-spark"] }
+]

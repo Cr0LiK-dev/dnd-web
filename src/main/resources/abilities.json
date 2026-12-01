@@ -1,0 +1,33 @@
+[
+  { "id": "cleave",       "name": "Размашистый удар",       "stat": "STRENGTH",     "type": "ATTACK", "value": 8,  "cooldown": 1, "cost": 0 },
+  { "id": "power-strike", "name": "Мощный удар",            "stat": "STRENGTH",     "type": "ATTACK", "value": 12, "cooldown": 3, "cost": 0 },
+  { "id": "second-wind",  "name": "Второе дыхание",         "stat": "STRENGTH",     "type": "HEAL",   "value": 8,  "cooldown": 4, "cost": 0 },
+  { "id": "berserk-blow", "name": "Удар берсерка",          "stat": "STRENGTH",     "type": "ATTACK", "value": 16, "cooldown": 4, "cost": 1 },
+  { "id": "iron-resolve", "name": "Стальная воля",          "stat": "STRENGTH",     "type": "HEAL",   "value": 12, "cooldown": 5, "cost": 1 },
+
+  { "id": "backstab",     "name": "Удар в спину",           "stat": "DEXTERITY",    "type": "ATTACK", "value": 12, "cooldown": 3, "cost": 0 },
+  { "id": "twin-cuts",    "name": "Двойной надрез",         "stat": "DEXTERITY",    "type": "ATTACK", "value": 8,  "cooldown": 1, "cost": 0 },
+  { "id": "bandage",      "name": "Перевязка",              "stat": "DEXTERITY",    "type": "HEAL",   "value": 6,  "cooldown": 3, "cost": 0 },
+  { "id": "vital-strike", "name": "Удар по уязвимому месту", "stat": "DEXTERITY",   "type": "ATTACK", "value": 10, "cooldown": 2, "cost": 1 },
+  { "id": "assassinate",  "name": "Убийственный выпад",     "stat": "DEXTERITY",    "type": "ATTACK", "value": 18, "cooldown": 5, "cost": 2 },
+
+  { "id": "mana-bolt",    "name": "Магический снаряд",      "stat": "INTELLIGENCE", "type": "ATTACK", "value": 8,  "cooldown": 1, "cost": 0 },
+  { "id": "frost-ray",    "name": "Ледяной луч",            "stat": "INTELLIGENCE", "type": "ATTACK", "value": 9,  "cooldown": 1, "cost": 1 },
+  { "id": "fireball",     "name": "Огненный шар",           "stat": "INTELLIGENCE", "type": "ATTACK", "value": 14, "cooldown": 2, "cost": 2 },
+  { "id": "mend",         "name": "Исцеление",              "stat": "INTELLIGENCE", "type": "HEAL",   "value": 10, "cooldown": 3, "cost": 1 },
+  { "id": "arcane-blast", "name": "Чародейский взрыв",      "stat": "INTELLIGENCE", "type": "ATTACK", "value": 20, "cooldown": 4, "cost": 3 },
+
+  { "id": "sword-strike",  "name": "Удар мечом",       "stat": "STRENGTH",     "type": "ATTACK", "value": 6, "cooldown": 0, "cost": 0 },
+  { "id": "sword-lunge",   "name": "Выпад мечом",      "stat": "STRENGTH",     "type": "ATTACK", "value": 9, "cooldown": 2, "cost": 0 },
+  { "id": "dagger-stab",   "name": "Удар кинжалом",    "stat": "DEXTERITY",    "type": "ATTACK", "value": 5, "cooldown": 0, "cost": 0 },
+  { "id": "dagger-flurry", "name": "Шквал кинжалов",   "stat": "DEXTERITY",    "type": "ATTACK", "value": 8, "cooldown": 2, "cost": 0 },
+  { "id": "staff-strike",  "name": "Удар посохом",     "stat": "INTELLIGENCE", "type": "ATTACK", "value": 4, "cooldown": 0, "cost": 0 },
+  { "id": "staff-spark",   "name": "Искра",            "stat": "INTELLIGENCE", "type": "ATTACK", "value": 7, "cooldown": 2, "cost": 0 },
+
+  { "id": "whirlwind",      "name": "Вихрь клинков",           "stat": "STRENGTH",     "type": "ATTACK", "value": 11, "cooldown": 2, "cost": 1 },
+  { "id": "unbreakable",    "name": "Несокрушимость",          "stat": "STRENGTH",     "type": "HEAL",   "value": 16, "cooldown": 6, "cost": 2 },
+  { "id": "poison-blade",   "name": "Отравленный клинок",      "stat": "DEXTERITY",    "type": "ATTACK", "value": 13, "cooldown": 2, "cost": 1 },
+  { "id": "quick-recovery", "name": "Быстрое восстановление",  "stat": "DEXTERITY",    "type": "HEAL",   "value": 10, "cooldown": 4, "cost": 1 },
+  { "id": "lightning",      "name": "Молния",                  "stat": "INTELLIGENCE", "type": "ATTACK", "value": 16, "cooldown": 3, "cost": 2 },
+  { "id": "greater-heal",   "name": "Великое исцеление",       "stat": "INTELLIGENCE", "type": "HEAL",   "value": 16, "cooldown": 5, "cost": 2 }
+]

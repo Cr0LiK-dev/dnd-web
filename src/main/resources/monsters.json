@@ -1,0 +1,26 @@
+[
+  {
+    "id": "goblin-king",
+    "name": "Король гоблинов",
+    "hp": 18,
+    "armorClass": 12,
+    "legendaryPoints": 2,
+    "actions": [
+      { "type": "attack", "name": "Удар булавой",   "attackBonus": 3, "damage": 5 },
+      { "type": "attack", "name": "Бросок дротика", "attackBonus": 2, "damage": 3 }
+    ],
+    "legendaryActions": [
+      { "cost": 1, "action": { "type": "attack", "name": "Подножка",       "attackBonus": 3, "damage": 2 } },
+      { "cost": 2, "action": { "type": "attack", "name": "Яростный рывок", "attackBonus": 4, "damage": 4 } }
+    ]
+  },
+  {
+    "id": "goblin",
+    "name": "Гоблин",
+    "hp": 10,
+    "armorClass": 13,
+    "actions": [
+      { "type": "attack", "name": "Кривой нож", "attackBonus": 2, "damage": 3 }
+    ]
+  }
+]

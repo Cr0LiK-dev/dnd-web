@@ -1,0 +1,26 @@
+[
+  {
+    "id": "warrior",
+    "name": "Воин",
+    "stats": { "strength": 16, "dexterity": 12, "intelligence": 8 },
+    "weapon": "longsword",
+    "abilityPool": ["cleave", "power-strike", "second-wind", "berserk-blow", "iron-resolve"],
+    "learnable": ["whirlwind", "unbreakable"]
+  },
+  {
+    "id": "rogue",
+    "name": "Разбойник",
+    "stats": { "strength": 10, "dexterity": 16, "intelligence": 12 },
+    "weapon": "daggers",
+    "abilityPool": ["backstab", "twin-cuts", "bandage", "vital-strike", "assassinate"],
+    "learnable": ["poison-blade", "quick-recovery"]
+  },
+  {
+    "id": "mage",
+    "name": "Маг",
+    "stats": { "strength": 8, "dexterity": 12, "intelligence": 16 },
+    "weapon": "staff",
+    "abilityPool": ["mana-bolt", "frost-ray", "fireball", "mend", "arcane-blast"],
+    "learnable": ["lightning", "greater-heal"]
+  }
+]
